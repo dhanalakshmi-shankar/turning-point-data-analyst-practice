@@ -38,9 +38,18 @@ Present the answer in Excel, SQL, Python, and a 1-page Power BI dashboard, endin
 | `04-powerbi/` | Week 4 | dashboard screenshot / PDF |
 | `05-insights/` | Week 4 | 1-page summary |
 
-## Progress checklist
+## Kaggle integration
+
+- Kaggle is the dataset source and the Week 3 Python workspace. GitHub is the main portfolio and progress tracker.
+- Dataset on Kaggle: https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+- Week 3: create a Kaggle notebook, add this dataset as input, complete the tasks in `03-python/README.md`, publish the notebook, and add its link in `PROGRESS.md` and `03-python/README.md`. The notebook's first cell should link back to this GitHub repo.
+- Kaggle notebook: _not created yet_
+
+## Progress
+
+See **[PROGRESS.md](PROGRESS.md)** for the live tracker (status per week, overall %, daily log).
 
 - [ ] Week 1 — Excel report reviewed
 - [ ] Week 2 — SQL queries reviewed
-- [ ] Week 3 — Python notebook reviewed
+- [ ] Week 3 — Python / Kaggle notebook reviewed
 - [ ] Week 4 — Power BI dashboard + summary reviewed
